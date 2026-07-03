@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divesh Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h1></h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h2 id="mainText">
+            Hi, I'm <span>Divesh Lulla</span><br>
+            Full Stack Developer
+            </h2>
+
+            <p>
+            Passionate Full Stack Developer with hands-on experience in web development, cybersecurity, and machine learning projects.
+            </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="project-btn">
+            View Projects
+            </a>
+
+            <a href="resume.pdf" download class="project-btn">
+            Download Resume
+            </a>
+
+            
+        </div>
+
+        <div class="social-links">
+
+        <a href="https://wa.me/917822891432" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="https://instagram.com/_divesh_lulla_" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://linkedin.com/in/diveshlulla" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <!--
+        <a href="https://github.com/YOURUSERNAME" target="_blank">
+            <i class="fa-brands fa-github"></i>
+        </a>
+    -->
+
+        <a href="mailto:diveshlulla90@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+
+    </div>
+        </div>
+
+        <div class="hero-image">
+            <img id="profilePic" src="01.jpg" alt="profile">
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+    <h2>About Me</h2>
+
+    <p>
+    Aspiring engineer with strong analytical thinking and a passion for learning new technologies. I have hands-on experience in web development, cybersecurity, and data-driven projects, where I learned to solve real-world problems using practical and logical approaches. I’m a quick learner who enjoys working in teams, adapting to challenges, and contributing to meaningful solutions that create real impact.
+    </p>
+
+<section class="skills" id="skills">
+
+    <h2>Skills</h2>
+
+    <div class="skill-container">
+
+        <div class="card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>Frontend </h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-node-js"></i>
+            <h3>Node.js</h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-database"></i>
+            <h3>MySQL</h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-brands fa-python"></i>
+            <h3>Python</h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Cyber Security</h3>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-robot"></i>
+            <h3>Machine Learning</h3>
+        </div>
+
+     
+
+<div class="card">
+    <i class="fa-solid fa-chart-column"></i>
+    <h3>Tableau</h3>
+</div>
+
+    <!-- <div class="card">
+            <i class="fa-solid fa-paper-plane"></i>
+            <h3>Saleshandy</h3>
+    </div> -->
+<!-- 
+    <div class="card">
+            <i class="fa-solid fa-inbox"></i>
+            <h3>TrulyInbox</h3>
+    </div> -->
+
+    <div class="card">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Canva</h3>
+    </div>
+      <div class="card">
+    <i class="fa-solid fa-vial-circle-check"></i>
+    <h3>Software Testing</h3>
+</div>
+    </div>
+
+</section>
+
+<section class="projects" id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="project-container">
+
+        <!-- Project 1 -->
+
+        <div class="project-card">
+
+            <h3>Student Profile Management System</h3>
+
+            
+
+            <p>
+                A full-stack web application for managing student academic,
+                personal, and extracurricular records with role-based access.
+            </p>
+
+           
+
+            <div class="project-buttons">
+             <!--   <a href="#" class="project-btn">GitHub</a> -->
+            </div>
+
+            <button onclick="openProject('student')" class="project-btn">
+                View Details
+            </button>
+
+        </div>
+
+        <!-- Project 2 -->
+
+        <div class="project-card">
+
+            <h3>College Cutoff Predictor</h3>
+
+            
+
+            <p>
+                A machine learning application designed to predict engineering
+                college cutoffs using historical admission data.
+            </p>
+
+            
+
+            <div class="project-buttons">
+                <!--<a href="#" class="project-btn">GitHub</a> -->
+            </div>
+
+            <button onclick="openProject('cutoff')" class="project-btn">
+                View Details
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="education" id="education">
+
+    <h2>Education</h2>
+
+    <div class="edu-tabs">
+
+        <button class="edu-tab active" onclick="showEducation('degree')">
+            Degree
+        </button>
+
+        <button class="edu-tab" onclick="showEducation('diploma')">
+            Diploma
+        </button>
+
+        <button class="edu-tab" onclick="showEducation('ssc')">
+            SSC
+        </button>
+
+    </div>
+
+    <div class="edu-content">
+
+        <div id="degree" class="edu-info active-edu">
+            <h3>Bachelor of Engineering in Information Technology</h3>
+            <p>Vivekanand Education Society's Institute of Technology, Mumbai</p>
+            <span>October 2023 - May 2026</span>
+        </div>
+
+        <div id="diploma" class="edu-info">
+            <h3>Diploma in Computer Engineering</h3>
+            <p>Vivekanand Education Society's Polytechnic, Mumbai</p>
+            <span>August 2020 - July 2023</span>
+        </div>
+
+        <div id="ssc" class="edu-info">
+            <h3>SSC (10th Grade)</h3>
+            <p>Fr. Agnel Multipurpose School, Ambernath</p>
+            <span>March 2020</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contact-form">
+        <input type="text" id="name" placeholder="Enter Your Name">
+        <input type="email" id="email" placeholder="Enter Your Email">
+        <input type="tel" id="phone" placeholder="Enter Your Phone Number">
+        <textarea id="message" placeholder="Write Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+<div id="projectModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close-btn" onclick="closeProject()">&times;</span>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+        </div>
+
+        <div class="footer-social">
+            <a href="https://linkedin.com/in/diveshlulla" target="_blank">LinkedIn</a>
+            <a href="mailto:diveshlulla90@gmail.com">Email</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Divesh Lulla</p>
+    </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
