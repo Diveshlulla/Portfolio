@@ -3,7 +3,28 @@ function openProject(project){
     let title = document.getElementById("modalTitle");
     let description = document.getElementById("modalDescription");
 
-    if(project === "student"){
+    if(project === "billing"){
+
+        title.innerHTML = "Billing, Ledger & Invoice Management System";
+
+        description.innerHTML = `
+        Technologies Used:
+        Python, Flask, SQLite, Jinja2, HTML5, CSS3, JavaScript, PyInstaller
+
+        <br><br>
+
+        Features:
+        <ul>
+            <li>Multi-page invoicing with searchable dropdowns &amp; live calculations</li>
+            <li>FIFO payment settlement &amp; automatic bill recalculation</li>
+            <li>2-up PDF/HTML printing, date-range ledgers &amp; bulk ZIP/CSV export</li>
+            <li>PBKDF2-HMAC-SHA256 auth, .db backup/restore &amp; 11 automated tests</li>
+        </ul>
+        `;
+
+    }
+
+    else if(project === "student"){
 
         title.innerHTML = "Student Profile Management System";
 
